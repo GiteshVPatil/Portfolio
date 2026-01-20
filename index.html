@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giteshkumar Patil | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">Gitesh<span>.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="menu-btn" id="menuBtn">☰</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero container" id="home">
+    <div class="hero-content">
+      <p class="tag">Full Stack Developer (MERN)</p>
+      <h1>Hi, I'm <span>Giteshkumar Patil</span></h1>
+      <h2 class="typing" id="typingText"></h2>
+
+      <p class="hero-desc">
+        I build responsive web apps using <b>React.js</b>, <b>Node.js</b>, <b>Express.js</b> and <b>MongoDB</b>.
+        I also enjoy building impactful projects like Trading Simulators and AI tools.
+      </p>
+
+      <div class="hero-buttons">
+        <a class="btn primary" href="#projects">View Projects</a>
+        <a class="btn outline" href="#contact">Contact Me</a>
+      </div>
+
+      <div class="socials">
+        <a href="https://linkedin.com/in/gitesh-patil-586078294" target="_blank">LinkedIn</a>
+        <a href="https://github.com/GiteshVPatil" target="_blank">GitHub</a>
+        <a href="mailto:giteshvp16@gmail.com">Email</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="profile-circle">
+        <span>GP</span>
+      </div>
+      <div class="hero-card-content">
+        <h3>Quick Info</h3>
+        <p><b>Location:</b> Pune, India</p>
+        <p><b>Email:</b> giteshvp16@gmail.com</p>
+        <p><b>Focus:</b> MERN Stack + REST APIs</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section container" id="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-desc">
+      I’m a Computer Engineering student passionate about building full-stack applications.
+      I have internship experience as a Full Stack Developer and have built projects like a
+      trading simulator with live market data and an AI Code Reviewer tool.
+    </p>
+
+    <div class="about-grid">
+      <div class="about-box">
+        <h3>Education</h3>
+        <p><b>B.E. Computer Engineering</b></p>
+        <p>Keystone School of Engineering, Pune</p>
+        <p>CGPA: 6.03/10 (Expected 2026)</p>
+      </div>
+
+      <div class="about-box">
+        <h3>What I Do</h3>
+        <ul>
+          <li>Build MERN applications (Frontend + Backend)</li>
+          <li>Create REST APIs and database integration</li>
+          <li>Write clean UI with responsive layouts</li>
+          <li>Deploy and maintain projects with Git/GitHub</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section container" id="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Languages</h3>
+        <p>Java, JavaScript, SQL</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Frontend</h3>
+        <p>HTML5, CSS3, React.js, Hooks</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Backend</h3>
+        <p>Node.js, Express.js, REST APIs</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Database</h3>
+        <p>MongoDB, MySQL</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Tools</h3>
+        <p>GitHub, VS Code, Thunder Client, MongoDB Atlas</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Soft Skills</h3>
+        <p>Teamwork, Leadership, Adaptability, Time Management</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section container" id="experience">
+    <h2 class="section-title">Experience</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="timeline-content">
+          <h3>Full Stack Developer Intern</h3>
+          <p class="muted">The Website Makers | Jan 2025 – Mar 2025</p>
+          <ul>
+            <li>Worked on MERN modules and integrated frontend with backend REST APIs.</li>
+            <li>Improved responsiveness and resolved bugs in React components.</li>
+            <li>Used Git/GitHub for version control and collaboration.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section container" id="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <h3>Artha-Mantra (Trading Simulator)</h3>
+        <p class="muted">MERN Stack • Chart.js • Live NSE Data</p>
+        <p>
+          Full-stack trading simulator with live market data, portfolio tracking,
+          real-time trade execution, and P&L insights.
+        </p>
+        <div class="project-tags">
+          <span>React</span><span>Node</span><span>Express</span><span>MongoDB</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="btn small outline">GitHub</a>
+          <a href="#" class="btn small primary">Live Demo</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <h3>AI Code Reviewer</h3>
+        <p class="muted">Gemini 2.5 Pro API • JavaScript</p>
+        <p>
+          AI-powered tool that reviews code, detects errors, and suggests improvements
+          for readability, security, and performance.
+        </p>
+        <div class="project-tags">
+          <span>JavaScript</span><span>AI API</span><span>UI</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="btn small outline">GitHub</a>
+          <a href="#" class="btn small primary">Live Demo</a>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="note">
+      *Replace GitHub/Live Demo links with your real project URLs.
+    </p>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section container" id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Let’s Work Together</h3>
+        <p>If you have an internship/job opportunity or project, feel free to reach out!</p>
+
+        <div class="contact-info">
+          <p><b>Email:</b> <a href="mailto:giteshvp16@gmail.com">giteshvp16@gmail.com</a></p>
+          <p><b>Phone:</b> +91-7709047081</p>
+          <p><b>LinkedIn:</b> <a target="_blank" href="https://linkedin.com/in/gitesh-patil-586078294">Profile</a></p>
+        </div>
+      </div>
+
+      <form class="form" id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p class="form-msg" id="formMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Giteshkumar Patil. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
